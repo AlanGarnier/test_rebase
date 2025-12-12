@@ -1,0 +1,21 @@
+
+
+
+Voici mon projet : Développer une application qui aide les joueurs à mieux gérer leur temps de jeu tout en intégrant des conseils personnalisés pour adopter des habitudes saines. Il y aura un mvp contenant les fonctionnalités dans un premier temps puis des fonctionnalités avancées dans le futur. Le nom de ma solution, c'est "Keep Care". Notre approche cible trois segments distincts mais complémentaires, unis par un objectif commun : l'équilibre entre passion gaming et le bien-être.
+1. Cœur de cible : Les parents de jeunes joueurs (12-17 ans)
+2. Cible principale : Les joueurs de 12 à 30 ans
+3. Cible secondaire : Influenceurs, joueurs pros, professionnels de santé
+
+Dans le cadre de la réalisation d'un canevas proposition de valeur, fais-moi 2 à 3 exemples de phrases professionnelles, claires pour présenter la proposition de valeur. Les phrases ne doivent pas être générales, mais approfondie et cohérente avec le projet.
+
+Fais-moi 2 à 3 exemples de phrases pour décrire le segment de clientèle. Les phrases ne doivent pas être générales, mais approfondie et cohérente avec le projet.
+
+Fais-moi 2 à 3 exemples de phrases pour décrire le problème identifié. Les phrases ne doivent pas être générales, mais approfondie et cohérente avec le projet.
+
+Fais-moi 2 à 3 exemples de phrases courtes claire et concise pour présenter la solution. Les phrases ne doivent pas être générales, mais approfondie et cohérente avec le projet.
+
+Fais-moi 2 à 3 exemples de phrases pour présenter les bénéfices clés de la solution. Les phrases ne doivent pas être générales, mais approfondie et cohérente avec le projet.
+
+Fais-moi 2 à 3 exemples de phrases pour présenter des éléments de différenciation de la solution. Les phrases ne doivent pas être générales, mais approfondie et cohérente avec le projet.
+
+Fais-moi 2 à 3 exemples de phrases courtes claire et concise pour présenter une conclusion de la proposition de valeur. Les phrases ne doivent pas être générales, mais approfondie et cohérente avec le projet.
